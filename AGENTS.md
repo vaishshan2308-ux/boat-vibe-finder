@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## boAt single-page structure
+
+- Keep the boAt page in focused components under `src/components/boat/` and keep editable product and FAQ content in `src/data/boat-content.ts`, so sections and placeholder data stay easy to replace independently.
